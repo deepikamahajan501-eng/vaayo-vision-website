@@ -9,6 +9,7 @@ import HomePage from "@/pages/HomePage";
 import AboutPage from "@/pages/AboutPage";
 import ServicesPage from "@/pages/ServicesPage";
 import WhyChooseUsPage from "@/pages/WhyChooseUsPage";
+import CaseStudiesPage from "@/pages/CaseStudiesPage";
 import ContactPage from "@/pages/ContactPage";
 
 function ScrollToTop() {
@@ -30,6 +31,7 @@ function AppContent() {
           <Route path="/about" element={<AboutPage />} />
           <Route path="/services" element={<ServicesPage />} />
           <Route path="/why-us" element={<WhyChooseUsPage />} />
+          <Route path="/case-studies" element={<CaseStudiesPage />} />
           <Route path="/contact" element={<ContactPage />} />
         </Routes>
       </main>

@@ -39,6 +39,7 @@ const Footer = () => (
               { label: 'About', to: '/about' },
               { label: 'Services', to: '/services' },
               { label: 'Why Us', to: '/why-us' },
+              { label: 'Case Studies', to: '/case-studies' },
               { label: 'Contact', to: '/contact' },
             ].map(l => (
               <Link key={l.label} to={l.to} className="text-sm text-slate-400 hover:text-[#C9A84C] transition-colors duration-300">{l.label}</Link>

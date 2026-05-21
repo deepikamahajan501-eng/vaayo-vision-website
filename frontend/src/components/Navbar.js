@@ -8,6 +8,7 @@ const navLinks = [
   { to: '/about', label: 'About' },
   { to: '/services', label: 'Services' },
   { to: '/why-us', label: 'Why Us' },
+  { to: '/case-studies', label: 'Case Studies' },
   { to: '/contact', label: 'Contact' },
 ];
 
