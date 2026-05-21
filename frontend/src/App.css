@@ -1,34 +1,83 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+.gold-gradient-text {
+    background: linear-gradient(135deg, #C9A84C, #D4BA6A, #E8D48B, #C9A84C);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+.glass-card {
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.glass-card:hover {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(201, 168, 76, 0.35);
+    box-shadow: 0 0 40px rgba(201, 168, 76, 0.12), 0 8px 32px rgba(0, 0, 0, 0.4);
+    transform: translateY(-4px);
 }
 
-.App-link {
-    color: #61dafb;
+.btn-gold {
+    background: #C9A84C;
+    color: #0A0F2C;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+.btn-gold::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+    transition: left 0.5s ease;
+}
+
+.btn-gold:hover::after {
+    left: 100%;
+}
+
+.btn-gold:hover {
+    background: #fff;
+    color: #0A0F2C;
+    box-shadow: 0 0 30px rgba(201, 168, 76, 0.3);
+}
+
+.btn-outline-gold {
+    background: transparent;
+    border: 1px solid #C9A84C;
+    color: #C9A84C;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-gold:hover {
+    background: #C9A84C;
+    color: #0A0F2C;
+    box-shadow: 0 0 30px rgba(201, 168, 76, 0.3);
+}
+
+.section-dark {
+    background: #0A0F2C;
+}
+
+.section-light {
+    background: #131A3F;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+}
+
+.animate-float {
+    animation: float 6s ease-in-out infinite;
 }
