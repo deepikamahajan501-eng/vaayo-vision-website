@@ -1,0 +1,121 @@
+{
+  "theme": "dark",
+  "archetype": "5 (Jewel & Luxury)",
+  "brand": {
+    "name": "Vaayo Vision Consulting",
+    "founder": "Amit Thakur, PMP, P.Eng, M.Sc.",
+    "vibe": "McKinsey meets Apple meets modern SaaS company. Ultra premium, bold, modern."
+  },
+  "colors": {
+    "primary_navy": "#0A0F2C",
+    "surface_navy": "#131A3F",
+    "accent_gold": "#C9A84C",
+    "accent_gold_glow": "rgba(201, 168, 76, 0.4)",
+    "text_primary": "#FFFFFF",
+    "text_secondary": "#E2E8F0",
+    "glass_bg": "rgba(255, 255, 255, 0.03)",
+    "glass_border": "rgba(255, 255, 255, 0.08)",
+    "gold_border": "rgba(201, 168, 76, 0.25)"
+  },
+  "typography": {
+    "headings": {
+      "family": "Playfair Display, serif",
+      "weights": ["400", "600", "700"],
+      "styling": "tracking-tight leading-tight"
+    },
+    "body": {
+      "family": "Inter, sans-serif",
+      "weights": ["300", "400", "500"],
+      "styling": "leading-relaxed tracking-normal"
+    },
+    "hierarchy": {
+      "h1": "text-5xl md:text-6xl lg:text-7xl font-serif font-bold text-white",
+      "h2": "text-4xl md:text-5xl font-serif font-semibold text-white",
+      "h3": "text-2xl md:text-3xl font-serif font-medium text-white",
+      "h4": "text-xl font-serif font-medium text-white",
+      "body": "text-base md:text-lg text-slate-300 font-sans font-light",
+      "overline": "text-sm uppercase tracking-[0.2em] text-[#C9A84C] font-semibold font-sans"
+    }
+  },
+  "layout_spacing": {
+    "container": "max-w-7xl mx-auto px-6 md:px-12",
+    "section_padding": "py-24 md:py-32",
+    "grid_bento": "grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-8",
+    "glass_card_padding": "p-8 md:p-12"
+  },
+  "surfaces_and_effects": {
+    "glassmorphism": "backdrop-blur-xl bg-white/[0.03] border border-white/[0.08] shadow-[0_8px_32px_rgba(0,0,0,0.5)]",
+    "glassmorphism_hover": "hover:bg-white/[0.06] hover:border-[#C9A84C]/40 transition-all duration-300",
+    "glow_effect": "shadow-[0_0_40px_rgba(201,168,76,0.15)]",
+    "button_primary": "bg-[#C9A84C] text-[#0A0F2C] font-semibold px-8 py-4 rounded-none hover:bg-white hover:text-[#0A0F2C] transition-colors duration-300",
+    "button_outline": "bg-transparent border border-[#C9A84C] text-[#C9A84C] px-8 py-4 rounded-none hover:bg-[#C9A84C] hover:text-[#0A0F2C] transition-colors duration-300"
+  },
+  "animations": {
+    "scroll_reveal": "Framer Motion initial opacity-0 y-10, animate on inView",
+    "stagger_children": "stagger 0.1s for lists and grids",
+    "hover_lift": "hover:-translate-y-1 hover:shadow-2xl transition-all duration-300"
+  },
+  "media": {
+    "hero_3d_background": "https://static.prod-images.emergentagent.com/jobs/b78c1847-d2bd-4918-93bc-598b6c1bfa62/images/76aea8b45c1ae6fbff8532106067b04a5ba6a8cb65f9c283536da730b8051d0e.png",
+    "abstract_strategy_bg": "https://static.prod-images.emergentagent.com/jobs/b78c1847-d2bd-4918-93bc-598b6c1bfa62/images/9894210b8f090d09171a52d274f6e0e3faf4606ea930ba5907c85bc7aa73d6d2.png",
+    "amit_founder_portrait": "https://static.prod-images.emergentagent.com/jobs/b78c1847-d2bd-4918-93bc-598b6c1bfa62/images/23ea22cd3fa9eccc3cfc495b29b72506c44518b7a1ba05efd7554a190eccdbdb.png",
+    "premium_office": "https://static.prod-images.emergentagent.com/jobs/b78c1847-d2bd-4918-93bc-598b6c1bfa62/images/a273daf2584ba9a021d4f82b3f8470a8a7512adb3240c74a666ec5e269cf473a.png",
+    "sponsor_logos": [
+      "https://images.unsplash.com/photo-1564020107305-887406507ad6",
+      "https://images.pexels.com/photos/12802261/pexels-photo-12802261.jpeg",
+      "https://images.pexels.com/photos/31461307/pexels-photo-31461307.jpeg"
+    ]
+  },
+  "pages": {
+    "home": {
+      "sections": [
+        "Hero (3D Particles effect via react-tsparticles or Framer Motion over hero_3d_background, Animated Stats)",
+        "About Snapshot (amit_founder_portrait, brief bio)",
+        "Services Cards (5 glassmorphism cards, staggered scroll)",
+        "Approach Timeline (4 steps, vertical connecting line)",
+        "Trusted By Logos (Infinite marquee using sponsor_logos)",
+        "Testimonials Carousel",
+        "CTA Section"
+      ]
+    },
+    "about": {
+      "sections": [
+        "Header (abstract_strategy_bg overlay)",
+        "Founder Bio (Detailed Amit Thakur bio, PMP, P.Eng, M.Sc.)",
+        "Mission & Vision",
+        "Credentials Badge Cards",
+        "Career Timeline"
+      ]
+    },
+    "services": {
+      "sections": [
+        "Header (premium_office background)",
+        "5 Detailed Service Sections (Alternating left/right layouts with high contrast imagery/icons)",
+        "CTA"
+      ]
+    },
+    "why_choose_us": {
+      "sections": [
+        "Header",
+        "Feature Cards (Bento grid style)",
+        "Animated Stats Counters"
+      ]
+    },
+    "contact": {
+      "sections": [
+        "Contact Form (Shadcn customized forms)",
+        "Contact Info (Email, Phone, Location)",
+        "Floating WhatsApp Button (Fixed bottom right)"
+      ]
+    }
+  },
+  "components_instructions": {
+    "icons": "Use lucide-react for sharp, clean, scalable icons.",
+    "particles": "Use tsparticles and @tsparticles/react for the 3D canvas particle hero effect. Golden particles `#C9A84C` on a transparent/dark background.",
+    "navbar": "Sticky header with glassmorphism `backdrop-blur-xl bg-[#0A0F2C]/80`. Add a 1px bottom border of `border-white/10`. Must have desktop links visible.",
+    "timeline": "Use a vertical glowing line (gradient from top to bottom) for both approach and career timelines.",
+    "data_testid": "ALL interactive elements MUST include data-testid attribute in kebab-case format.",
+    "html_tags": "Avoid native inputs, use Shadcn UI customized to match dark/gold theme.",
+    "tailwind_config": "Include Playfair Display and Inter in fontFamily. Ensure color palette is mapped."
+  }
+}
