@@ -7,7 +7,7 @@ const Footer = () => (
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
         <div>
           <Link to="/" className="inline-block">
-            <img src="https://customer-assets.emergentagent.com/job_amit-thakur-pmp/artifacts/jkwanf9b_e35efe09-9a20-457a-bded-b2f2efab44fd-removebg-preview.png" alt="Vaayo Vision Consulting" className="h-20 w-auto object-contain" />
+            <img src="https://customer-assets.emergentagent.com/job_amit-thakur-pmp/artifacts/jkwanf9b_e35efe09-9a20-457a-bded-b2f2efab44fd-removebg-preview.png" alt="Vaayo Vision Consulting" className="h-28 w-auto object-contain" />
           </Link>
           <p className="text-slate-400 text-sm mt-4 leading-relaxed">
             Forward-thinking project management and consulting firm delivering measurable success through PMI-based methodologies and AI-powered solutions.

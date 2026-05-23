@@ -34,7 +34,7 @@ const Navbar = () => {
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-24">
         <Link to="/" data-testid="navbar-logo" className="flex items-center">
-          <img src="https://customer-assets.emergentagent.com/job_amit-thakur-pmp/artifacts/jkwanf9b_e35efe09-9a20-457a-bded-b2f2efab44fd-removebg-preview.png" alt="Vaayo Vision Consulting" className="h-20 md:h-24 w-auto object-contain" />
+          <img src="https://customer-assets.emergentagent.com/job_amit-thakur-pmp/artifacts/jkwanf9b_e35efe09-9a20-457a-bded-b2f2efab44fd-removebg-preview.png" alt="Vaayo Vision Consulting" className="h-28 md:h-32 w-auto object-contain" />
         </Link>
 
         <div className="hidden lg:flex items-center gap-8">
@@ -69,7 +69,7 @@ const Navbar = () => {
           </SheetTrigger>
           <SheetContent side="right" className="bg-[#0A0F2C] border-l border-white/10 w-72">
             <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
-            <img src="https://customer-assets.emergentagent.com/job_amit-thakur-pmp/artifacts/jkwanf9b_e35efe09-9a20-457a-bded-b2f2efab44fd-removebg-preview.png" alt="Vaayo Vision Consulting" className="h-14 w-auto object-contain mb-8" />
+            <img src="https://customer-assets.emergentagent.com/job_amit-thakur-pmp/artifacts/jkwanf9b_e35efe09-9a20-457a-bded-b2f2efab44fd-removebg-preview.png" alt="Vaayo Vision Consulting" className="h-20 w-auto object-contain mb-8" />
             <div className="flex flex-col gap-6">
               {navLinks.map(link => (
                 <Link
