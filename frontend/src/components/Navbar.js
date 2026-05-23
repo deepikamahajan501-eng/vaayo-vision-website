@@ -33,10 +33,8 @@ const Navbar = () => {
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between h-20">
-        <Link to="/" data-testid="navbar-logo" className="flex items-center gap-2 group">
-          <span className="text-xl md:text-2xl font-serif font-bold text-white tracking-tight">
-            Vaayo <span className="text-[#C9A84C] group-hover:text-white transition-colors duration-300">Vision</span>
-          </span>
+        <Link to="/" data-testid="navbar-logo" className="flex items-center">
+          <img src="https://customer-assets.emergentagent.com/job_amit-thakur-pmp/artifacts/nwm4qk7l_e35efe09-9a20-457a-bded-b2f2efab44fd.jpeg" alt="Vaayo Vision Consulting" className="h-12 md:h-14 w-auto object-contain" style={{ mixBlendMode: 'screen' }} />
         </Link>
 
         <div className="hidden lg:flex items-center gap-8">
@@ -70,9 +68,8 @@ const Navbar = () => {
             </button>
           </SheetTrigger>
           <SheetContent side="right" className="bg-[#0A0F2C] border-l border-white/10 w-72">
-            <SheetTitle className="text-white font-serif text-xl mb-8">
-              Vaayo <span className="text-[#C9A84C]">Vision</span>
-            </SheetTitle>
+            <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
+            <img src="https://customer-assets.emergentagent.com/job_amit-thakur-pmp/artifacts/nwm4qk7l_e35efe09-9a20-457a-bded-b2f2efab44fd.jpeg" alt="Vaayo Vision Consulting" className="h-10 w-auto object-contain mb-8" style={{ mixBlendMode: 'screen' }} />
             <div className="flex flex-col gap-6">
               {navLinks.map(link => (
                 <Link

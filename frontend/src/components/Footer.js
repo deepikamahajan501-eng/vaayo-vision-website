@@ -6,8 +6,8 @@ const Footer = () => (
     <div className="max-w-7xl mx-auto px-6 md:px-12 py-16 md:py-20">
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
         <div>
-          <Link to="/" className="text-2xl font-serif font-bold text-white inline-block">
-            Vaayo <span className="text-[#C9A84C]">Vision</span>
+          <Link to="/" className="inline-block">
+            <img src="https://customer-assets.emergentagent.com/job_amit-thakur-pmp/artifacts/nwm4qk7l_e35efe09-9a20-457a-bded-b2f2efab44fd.jpeg" alt="Vaayo Vision Consulting" className="h-12 w-auto object-contain" style={{ mixBlendMode: 'screen' }} />
           </Link>
           <p className="text-slate-400 text-sm mt-4 leading-relaxed">
             Forward-thinking project management and consulting firm delivering measurable success through PMI-based methodologies and AI-powered solutions.
