@@ -114,7 +114,7 @@ const HomePage = () => {
               <div className="relative group">
                 <div className="absolute -inset-1 rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 bg-gradient-to-br from-[#C9A84C]/20 to-transparent" />
                 <div className="relative overflow-hidden rounded-xl">
-                  <img src="https://static.prod-images.emergentagent.com/jobs/b78c1847-d2bd-4918-93bc-598b6c1bfa62/images/23ea22cd3fa9eccc3cfc495b29b72506c44518b7a1ba05efd7554a190eccdbdb.png" alt="Amit Thakur" className="w-full object-cover aspect-[4/5] group-hover:scale-105 transition-transform duration-700" />
+                  <img src="https://customer-assets.emergentagent.com/job_amit-thakur-pmp/artifacts/r8e02sup_Zzzz.png" alt="Amit Thakur" className="w-full object-cover object-top aspect-[3/4] group-hover:scale-105 transition-transform duration-700" />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0A0F2C] via-transparent to-transparent" />
                 </div>
               </div>
