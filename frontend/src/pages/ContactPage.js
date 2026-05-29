@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Phone, Mail, MapPin, Facebook, Instagram, Twitter, Youtube, Send } from 'lucide-react';
-import { ScrollReveal } from '@/components/ScrollReveal';
+import { ScrollReveal } from '../components/ScrollReveal';
 import { motion } from 'framer-motion';
 import { toast } from 'sonner';
 

@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { Clock, Award, Brain, Settings, ArrowRight, ArrowUpRight } from 'lucide-react';
-import { ScrollReveal, AnimatedCounter, SectionHeading } from '@/components/ScrollReveal';
+import { ScrollReveal, AnimatedCounter, SectionHeading } from '../components/ScrollReveal';
 import { motion, useInView } from 'framer-motion';
 
 const ProgressBar = ({ value, color, delay = 0 }) => {

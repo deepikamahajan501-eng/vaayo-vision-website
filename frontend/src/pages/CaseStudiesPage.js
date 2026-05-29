@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { TrendingUp, Clock, Users, DollarSign, ArrowRight, ArrowUpRight, Factory, Plane, Cpu, GraduationCap, Shield, Building, ChevronRight } from 'lucide-react';
-import { ScrollReveal, SectionHeading } from '@/components/ScrollReveal';
+import { ScrollReveal, SectionHeading } from '../components/ScrollReveal';
 import { motion, useInView } from 'framer-motion';
 
 const caseStudies = [

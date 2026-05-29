@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { Search, Map, Rocket, CheckCircle, Award, Shield, BookOpen, Settings, Users, BarChart3, Briefcase, ArrowRight } from 'lucide-react';
-import { ScrollReveal, SectionHeading } from '@/components/ScrollReveal';
+import { ScrollReveal, SectionHeading } from '../components/ScrollReveal';
 import { motion, useInView } from 'framer-motion';
 
 const credentials = [

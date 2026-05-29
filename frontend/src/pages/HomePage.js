@@ -2,8 +2,8 @@ import { useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { Target, BarChart3, ClipboardCheck, Brain, GraduationCap, Search, Map, Rocket, CheckCircle, Star, ArrowRight, ChevronLeft, ChevronRight, Quote } from 'lucide-react';
 import { motion, useInView } from 'framer-motion';
-import ParticleCanvas from '@/components/ParticleCanvas';
-import { ScrollReveal, AnimatedCounter, SectionHeading } from '@/components/ScrollReveal';
+import ParticleCanvas from '../components/ParticleCanvas';
+import { ScrollReveal, AnimatedCounter, SectionHeading } from '../components/ScrollReveal';
 import { useState, useCallback } from 'react';
 
 const services = [
